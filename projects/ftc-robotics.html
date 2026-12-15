@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FTC Robot and Optimization Research — Ryan Stewart</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Lora:ital,wght@0,400;1,400&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/styles.css?v=8">
+</head>
+<body>
+  <nav class="site-nav solid" id="mainNav">
+    <div class="nav-inner">
+      <div class="nav-links">
+        <a href="../index.html#about">About Me</a>
+        <a href="../index.html#projects">Projects</a>
+        <a href="../index.html#skills">Skills</a>
+        <a href="../index.html#contact">Contact</a>
+        <a href="../assets/Ryan_Stewart_Resume.pdf" target="_blank" rel="noopener">Resume</a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="page-main">
+    <div class="page-crumb"><a href="../index.html#projects">&larr; Back to Projects</a></div>
+
+    <header class="page-title-block">
+      <h1>FTC Robot and Optimization Research</h1>
+      <p class="page-subtitle">FIRST Tech Challenge Team 516 &middot; Design &amp; FEA Analysis</p>
+    </header>
+
+    <section class="page-gallery" aria-label="FTC Team 516 and FEA visuals">
+      <figure class="wide">
+        <div class="gallery-frame">
+          <video class="cover" controls autoplay muted loop playsinline preload="metadata" poster="../assets/img/ftc/match-poster.jpg">
+            <source src="../assets/media/ftc-match.mp4" type="video/mp4">
+          </video>
+        </div>
+        <figcaption>Competition Match Video: Team 516 scoring field elements during autonomous and teleoperated play.</figcaption>
+      </figure>
+
+      <figure class="tall">
+        <div class="gallery-frame">
+          <img src="../assets/img/ftc/robot-cad-hero.png?v=2" data-zoom data-caption="Complete custom robot designed in Fusion 360." alt="FTC Team 516 full robot CAD render">
+        </div>
+        <figcaption>Complete custom robot designed in Fusion 360.</figcaption>
+      </figure>
+
+      <figure class="tall">
+        <div class="gallery-frame">
+          <img src="../assets/img/ftc/robot-field.webp" data-zoom data-caption="Completed robot on the competition field." alt="FTC 516 robot on competition field">
+        </div>
+        <figcaption>Completed robot on the competition field.</figcaption>
+      </figure>
+
+      <div class="gallery-subsystems" aria-label="CAD Robot Subsystems">
+        <h2 class="gallery-group-title">CAD Robot Subsystems</h2>
+        <div class="gallery-row-4">
+          <figure>
+            <div class="gallery-frame">
+              <img src="../assets/img/ftc/dr4b-cad.png?v=2" data-zoom data-caption="CAD Robot Subsystems — Lift assembly with dual-stacked spur gears." alt="Lift CAD assembly">
+            </div>
+            <figcaption>Lift</figcaption>
+          </figure>
+
+          <figure>
+            <div class="gallery-frame">
+              <img src="../assets/img/ftc/claw-arm-cad.png?v=2" data-zoom data-caption="CAD Robot Subsystems — Claw and pivot arm assembly." alt="Dual-servo claw and arm CAD assembly">
+            </div>
+            <figcaption>Claw &amp; Arm</figcaption>
+          </figure>
+
+          <figure>
+            <div class="gallery-frame">
+              <img src="../assets/img/ftc/gearbox-cad.png?v=2" data-zoom data-caption="CAD Robot Subsystems — Custom lift gearbox and 12 mm hex output axle." alt="Custom lift gearbox CAD assembly">
+            </div>
+            <figcaption>Lift Gearbox</figcaption>
+          </figure>
+
+          <figure>
+            <div class="gallery-frame">
+              <img src="../assets/img/ftc/drivetrain-cad.png?v=2" data-zoom data-caption="CAD Robot Subsystems — CNC-pocketed 6061 aluminum drivetrain chassis and lift towers." alt="Pocketed drivetrain CAD assembly">
+            </div>
+            <figcaption>Drivetrain</figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <div class="gallery-subsystems" aria-label="FEA Analysis">
+        <h2 class="gallery-group-title">FEA Analysis</h2>
+        <div class="gallery-row-2">
+          <figure>
+            <div class="gallery-frame">
+              <img src="../assets/img/ftc/fea-sideplate.png" data-zoom data-caption="FEA simulation with optimal fillet radius." alt="Final side plate FEA simulation">
+            </div>
+            <figcaption>FEA simulation with optimal fillet radius.</figcaption>
+          </figure>
+
+          <figure>
+            <div class="gallery-frame">
+              <img src="../assets/img/ftc/fea-chart.png" data-zoom data-caption="Max Von Mises stress vs. cutout fillet radius." alt="FEA maximum Von Mises stress vs. cutout bluntness chart">
+            </div>
+            <figcaption>Max Von Mises stress vs. cutout fillet radius.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="page-prose-stack">
+      <div class="page-section">
+        <h2>Objective</h2>
+        <p>Design a robust, efficient, and capable competition robot to reliably score field elements autonomously and under teleoperated control, while using stress simulation to optimally reduce chassis weight.</p>
+      </div>
+
+      <div class="page-section">
+        <h2>Contributions &amp; Skills</h2>
+        <ul>
+          <li><strong>Full-Robot Mechanical Design:</strong> Designed every subsystem in Fusion 360 following initial prototyping and research, including the mecanum drivetrain, high-speed lift, dual-side scoring linkage, and claw.</li>
+          <li><strong>Structural Stress Analysis (FEA):</strong> Simulated 24 triangular-cutout fillet radii (0.00&ndash;11.50 mm) under a 100 N impact load in Fusion 360, identifying a 3.50 mm fillet radius to minimize stress concentration without unnecessary chassis mass.</li>
+          <li><strong>Skills Applied:</strong> CAD, FEA, mechanism &amp; linkage design, sensor integration, waterjet fabrication, 3D printing, bandsaw, drill press, hacksaw, and iterative field testing.</li>
+        </ul>
+      </div>
+
+      <div class="page-section results-section">
+        <h2>Results</h2>
+        <p>Ranked top 10 in Florida with a 208-point high score, won Inspire and Think Award at League Championship, achieved 4-second scoring cycles, and ran the entire season with zero mechanical lift or linkage failures.</p>
+      </div>
+
+      <div class="page-section docs-section">
+        <h2>Reports &amp; Documentation</h2>
+        <div class="doc-thumb-cards">
+          <a class="doc-thumb-card" href="../assets/docs/FTC_516_Engineering_Portfolio_2022_23.pdf" target="_blank" rel="noopener" data-doc-cycler data-total="16" data-prefix="../assets/img/docs/port-p" data-ext=".jpg" data-title="Engineering Portfolio">
+            <div class="doc-thumb-col">
+              <div class="doc-thumb-frame">
+                <img src="../assets/img/docs/port-p01.jpg" alt="Engineering Portfolio page preview" data-doc-thumb-img>
+              </div>
+              <span class="doc-thumb-page" data-doc-page-label>p. 1 / 16</span>
+            </div>
+            <div class="doc-thumb-body">
+              <h3>Engineering Portfolio</h3>
+              <p>Drivetrain, odometry, DR4B lift, gearbox/linkage, claw kinematics, vision, and outreach.</p>
+              <span class="doc-thumb-cta">Open Full PDF &nearr;</span>
+            </div>
+          </a>
+
+          <a class="doc-thumb-card" href="../assets/docs/IB_Physics_Internal_Assessment_FEA.pdf" target="_blank" rel="noopener" data-doc-cycler data-total="14" data-prefix="../assets/img/docs/ia-p" data-ext=".jpg" data-title="FEA Perforated Plate Analysis">
+            <div class="doc-thumb-col">
+              <div class="doc-thumb-frame">
+                <img src="../assets/img/docs/ia-p01.jpg" alt="FEA Perforated Plate Analysis page preview" data-doc-thumb-img>
+              </div>
+              <span class="doc-thumb-page" data-doc-page-label>p. 1 / 14</span>
+            </div>
+            <div class="doc-thumb-body">
+              <h3>FEA Perforated Plate Analysis</h3>
+              <p>Fusion 360 static-stress simulations, load derivations, power-law regression, and raw data.</p>
+              <span class="doc-thumb-cta">Open Full PDF &nearr;</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <nav class="page-pager">
+      <a class="btn-cta btn-outline-dark" href="uf-mil.html">&larr; Prev: UF MIL Hardware</a>
+      <a class="btn-cta btn-outline-dark" href="dml-air-engine.html">Next: Machined Air Engine &rarr;</a>
+    </nav>
+  </main>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image preview">
+    <button class="lightbox-close" type="button" aria-label="Close preview">&times;</button>
+    <div class="lightbox-inner"><img src="" alt=""><div class="lightbox-caption"></div></div>
+  </div>
+  <script src="../assets/js/main.js?v=19"></script>
+</body>
+</html>

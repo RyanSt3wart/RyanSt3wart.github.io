@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ryan Stewart — Engineering Portfolio (4-Page Portrait Dossier)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Lora:ital,wght@0,400;1,400&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <div class="print-toolbar no-print">
+    <div class="print-toolbar-inner">
+      <div>
+        <span class="print-toolbar-title">4-Page Portrait PDF Dossier</span>
+        <span class="print-toolbar-sub"> &middot; US Letter Portrait (8.5&Prime; &times; 11&Prime;), 1 project per page</span>
+      </div>
+      <div style="display:flex; gap:0.5rem; flex-wrap:wrap;">
+        <a class="print-btn" href="index.html">&larr; Web Portfolio</a>
+        <a class="print-btn" href="assets/Ryan_Stewart_Portfolio.pdf" download>Download PDF</a>
+        <button class="print-btn primary" type="button" onclick="window.print()">Print / Save PDF</button>
+      </div>
+    </div>
+  </div>
+
+  <main class="sheet-stack">
+    <!-- ==================== PAGE 1: FPL CAPSTONE ==================== -->
+    <article class="sheet" aria-label="Project 1: FPL Conductor Sag Measurement Device">
+      <div>
+        <div class="sheet-topbar">
+          <div><strong>RYAN STEWART</strong> &middot; Mechanical, Robotics &amp; Aerospace Portfolio &middot; ryanjst3wart@gmail.com</div>
+          <div>PROJECT <strong>01 / 04</strong></div>
+        </div>
+
+        <header class="sheet-header">
+          <div class="sheet-title-wrap">
+            <h1>Autonomous Conductor Sag Measurement Device</h1>
+            <p class="sheet-subtitle">Florida Power &amp; Light (FPL) Capstone &mdash; Dual-Axis Optical &amp; LiDAR Field Inspection System</p>
+          </div>
+          <div class="sheet-role-box">
+            <div>Project Manager &amp; Hardware / CAD Lead</div>
+            <div class="sheet-disciplines">Full-Iteration CAD &middot; Optics &amp; LiDAR &middot; Pi Pico &amp; Servos</div>
+          </div>
+        </header>
+
+        <section class="sheet-visuals" aria-label="Project 1 visuals">
+          <figure class="sv-card hero">
+            <div class="sv-img-wrap">
+              <img class="cover" src="assets/img/fpl/hero-prototype.png" alt="Fall Prototype system showing SagApp iPad interface, Rigol power supply, Pi Pico breadboard, and 2-axis optical head">
+            </div>
+            <figcaption class="sv-cap"><strong>Integrated Fall Prototype:</strong> Companion iOS <em>SagApp</em> (left), Rigol DP832 DC supply &amp; Pi Pico servo harness (center), and 2-axis optical head (right).</figcaption>
+          </figure>
+          <figure class="sv-card">
+            <div class="sv-img-wrap">
+              <img src="assets/img/fpl/architecture.png" alt="Mechanical system architecture block diagram">
+            </div>
+            <figcaption class="sv-cap"><strong>System Architecture:</strong> Power &amp; control routing through Hirth-geared and belted pan/tilt housings to optics.</figcaption>
+          </figure>
+          <figure class="sv-card">
+            <div class="sv-img-wrap">
+              <img class="cover" src="assets/img/fpl/gimbal-closeup.png" alt="Close-up of 3D-printed 2-axis pan-tilt optical head with servo and LiDAR aperture">
+            </div>
+            <figcaption class="sv-cap"><strong>2-Axis Optical Head:</strong> Custom 3D-printed gimbal integrating pan stepper, goBILDA tilt servo, camera &amp; LiDAR.</figcaption>
+          </figure>
+        </section>
+      </div>
+
+      <section class="sheet-cols" aria-label="Project 1 engineering details">
+        <div class="sheet-block">
+          <h2>Objective &amp; High-Level Requirements</h2>
+          <p>Field crews at <strong>Florida Power &amp; Light</strong> need to verify overhead conductor sag accurately without manual survey bottlenecks. Our objective was to engineer a portable electromechanical optical instrument that autonomously locates power lines, aims an optical sensor package along the conductor, logs geometry, and guides operators via iOS.</p>
+          <ul>
+            <li><strong>Autonomous Aiming:</strong> Closed-loop 2-axis pan-tilt actuation informed by computer vision detection and LiDAR rangefinding.</li>
+            <li><strong>Compact &amp; Rigid Packaging:</strong> Field-ready tripod architecture enclosing cameras, LiDAR, scope, and zero-backlash drive stages.</li>
+            <li><strong>Guided Operator UX:</strong> Step-by-step measurement and job logging workflow in companion iOS <em>SagApp</em>.</li>
+          </ul>
+        </div>
+        <div class="sheet-block">
+          <h2>My Technical Contribution</h2>
+          <ul>
+            <li><strong>Project Management:</strong> Directed team deliverables, design reviews, supplier lead-time tracking, and cross-team integration across mechanical, electrical, CV, and iOS subteams.</li>
+            <li><strong>Hardware &amp; Optical Selection:</strong> Evaluated and specified Wide + Near FOV cameras, matching lenses, and LiDAR ranging hardware to meet angular resolution targets.</li>
+            <li><strong>Full-Iteration CAD:</strong> Modeled all prototype generations from initial benchtop laser proof-of-concept gimbal through the integrated Fall Prototype enclosure and actuator mounts.</li>
+            <li><strong>Electrical Integration:</strong> Wired Raspberry Pi Pico, pan/tilt servos and stepper motors, and Rigol DC power rails cleanly across moving gimbal axes.</li>
+          </ul>
+        </div>
+      </section>
+
+      <footer class="sheet-eval" aria-label="Project 1 results">
+        <div class="sheet-eval-top">
+          <div class="sheet-kpi"><strong>2-Axis Gimbal</strong><span>CV-guided trajectory tracking</span></div>
+          <div class="sheet-kpi"><strong>Multi-Sensor</strong><span>Wide/Near FOV + LiDAR + Scope</span></div>
+          <div class="sheet-kpi"><strong>Pi Pico + iOS</strong><span>Embedded control &amp; SagApp</span></div>
+          <div class="sheet-kpi"><strong>NDA Scoped</strong><span>Hardware PoC verified w/ FPL</span></div>
+        </div>
+        <p><strong>Evaluation vs. Objective:</strong> Bench proof-of-concept testing confirmed smooth 2-axis trajectory sweeping synced to digital curve commands, and the integrated Fall Prototype successfully unified optical sensing, Pi Pico actuation, DC power regulation, and <em>SagApp</em> job management. (Detailed specs omitted per FPL NDA.)</p>
+      </footer>
+    </article>
+
+    <!-- ==================== PAGE 2: UF MIL AUTONOMY ==================== -->
+    <article class="sheet" aria-label="Project 2: UF MIL Autonomous Aerial and Marine Hardware">
+      <div>
+        <div class="sheet-topbar">
+          <div><strong>RYAN STEWART</strong> &middot; Mechanical, Robotics &amp; Aerospace Portfolio &middot; UF Machine Intelligence Lab</div>
+          <div>PROJECT <strong>02 / 04</strong></div>
+        </div>
+
+        <header class="sheet-header">
+          <div class="sheet-title-wrap">
+            <h1>Autonomous Surface Vessel &amp; Drone Hardware</h1>
+            <p class="sheet-subtitle">UF Machine Intelligence Lab (uf-mil/mechanical) &mdash; <em>InvestiGator</em> Quadrotor &amp; <em>NaviGator</em> ASV</p>
+          </div>
+          <div class="sheet-role-box">
+            <div>Mechanical Subteam &middot; 2025</div>
+            <div class="sheet-disciplines">Fusion 360 &middot; UAV Buoyancy &middot; 80-20 Packaging &middot; PETG DFM</div>
+          </div>
+        </header>
+
+        <section class="sheet-visuals split-2x2" aria-label="Project 2 visuals">
+          <figure class="sv-card">
+            <div class="sv-img-wrap">
+              <img class="cover" src="assets/img/mil/investigator-hero.webp" alt="InvestiGator carbon-fiber quadrotor fitted with closed-cell foam flotation collar and 3D-printed brackets">
+            </div>
+            <figcaption class="sv-cap"><strong>InvestiGator UAV Flotation:</strong> Closed-cell foam recovery collar mounted to carbon X650 airframe.</figcaption>
+          </figure>
+          <figure class="sv-card">
+            <div class="sv-img-wrap">
+              <img src="assets/img/mil/investigator-cad.png" alt="Ryan Stewart mock cylindrical flotation CAD model on X650 quadrotor">
+            </div>
+            <figcaption class="sv-cap"><strong>Buoyancy CAD Trade Study:</strong> X650 cylinder float layout (20&Prime; &times; 3.64&Prime;, 70% submergence, SF 1.2).</figcaption>
+          </figure>
+          <figure class="sv-card">
+            <div class="sv-img-wrap">
+              <img src="assets/img/mil/camera-cad-8020.png" alt="Updated Fusion CAD of 15-degree downward NaviGator split-clamp camera mount on 80-20 extrusion">
+            </div>
+            <figcaption class="sv-cap"><strong>NaviGator 15&deg; Camera Mount:</strong> Re-indexed split-clamp legs spanning parallel 80-20 rails (1/4-20 bolts).</figcaption>
+          </figure>
+          <figure class="sv-card">
+            <div class="sv-img-wrap">
+              <img class="cover" src="assets/img/mil/camera-proto-parts.jpg" alt="3D-printed orange PETG camera mount clamps and internal M2 camera sled on workbench">
+            </div>
+            <figcaption class="sv-cap"><strong>Additive DFM Hardware:</strong> Bambu PETG split clamps, integrated bottom leg brackets &amp; M2 sled.</figcaption>
+          </figure>
+        </section>
+      </div>
+
+      <section class="sheet-cols" aria-label="Project 2 engineering details">
+        <div class="sheet-block">
+          <h2>Objective &amp; High-Level Requirements</h2>
+          <p>Support UF MIL&rsquo;s <strong>RobotX</strong> autonomous competition platforms across two hardware issues tracked in <code>uf-mil/mechanical</code>:</p>
+          <ul>
+            <li><strong>InvestiGator Quadrotor Flotation (#111):</strong> Make a <strong>7&ndash;8.5 lb</strong> autonomous UAV positively buoyant after an unscheduled water landing so electronics and LiPo packs remain recoverable without obstructing propellers or flight endurance.</li>
+            <li><strong>NaviGator Forward Camera Mount (#26):</strong> Replace a cracking printed bracket on the autonomous surface vessel&rsquo;s <strong>80-20 aluminum</strong> superstructure, locking optical pitch at <strong>15&deg; downward</strong> while reusing the waterproof tube.</li>
+          </ul>
+        </div>
+        <div class="sheet-block">
+          <h2>My Technical Contribution</h2>
+          <ul>
+            <li><strong>UAV Buoyancy Sizing &amp; Concept (#111):</strong> Derived displaced-volume targets (<em>1.2</em> safety factor at <em>70%</em> submergence &rarr; <strong>5&ndash;6.83 L</strong> closed-cell foam), modeled initial twin-cylinder floats in Fusion 360 to check landing-gear and rotor clearance, and sketched the removable 3D-printed leg-clamp + crossbar architecture later adapted into the final toroidal collar.</li>
+            <li><strong>ASV Mount CAD &amp; Tolerance Iteration (#26):</strong> Fixed M2 fastener clearance and accessibility on the internal camera sled via PLA test prints, realigned base mounting holes across physical 80-20 extrusion spacing, merged lower-leg geometry in Fusion 360, and printed final parts in <strong>Bambu PETG</strong> with <code>0.265&Prime;</code> clamp-hole prep.</li>
+          </ul>
+        </div>
+      </section>
+
+      <footer class="sheet-eval" aria-label="Project 2 results">
+        <div class="sheet-eval-top">
+          <div class="sheet-kpi"><strong>1.2&times; Buoyancy SF</strong><span>5&ndash;6.8 L foam @ 70% submergence</span></div>
+          <div class="sheet-kpi"><strong>15&deg; Pitch Lock</strong><span>80-20 dual-rail split-ring clamp</span></div>
+          <div class="sheet-kpi"><strong>PLA &rarr; PETG</strong><span>Fit-validated additive DFM</span></div>
+          <div class="sheet-kpi"><strong>2 Issues Closed</strong><span>Tracked in uf-mil/mechanical</span></div>
+        </div>
+        <p><strong>Evaluation vs. Objective:</strong> <em>InvestiGator</em> flotation progressed from hand calculations and mock CAD directly into a flight-mounted toroidal foam ring marked <em>Done</em> for RobotX 2026. The PETG <em>NaviGator</em> camera mount resolved sled accessibility and hole alignment requirements prior to closure when UF MIL transitioned to a new competition vessel.</p>
+      </footer>
+    </article>
+
+    <!-- ==================== PAGE 3: FTC 516 + FEA ==================== -->
+    <article class="sheet" aria-label="Project 3: FTC 516 Competition Robot and Structural FEA">
+      <div>
+        <div class="sheet-topbar">
+          <div><strong>RYAN STEWART</strong> &middot; Mechanical, Robotics &amp; Aerospace Portfolio &middot; FTC Team 516 &amp; IB Physics IA</div>
+          <div>PROJECT <strong>03 / 04</strong></div>
+        </div>
+
+        <header class="sheet-header">
+          <div class="sheet-title-wrap">
+            <h1>FTC Robot &amp; Optimization Research</h1>
+            <p class="sheet-subtitle">End-to-End Fusion 360 Mechatronic Design + Parametric Triangular Cutout Von Mises FEA Study (24 Trials)</p>
+          </div>
+          <div class="sheet-role-box">
+            <div>Full-Robot Mechanical Designer &middot; 2022&ndash;23</div>
+            <div class="sheet-disciplines">Fusion 360 CAD &middot; Static Stress FEA &middot; DR4B &amp; Linkages &middot; 6061-T6</div>
+          </div>
+        </header>
+
+        <section class="sheet-visuals split-2x2" aria-label="Project 3 visuals">
+          <figure class="sv-card">
+            <div class="sv-img-wrap">
+              <img src="assets/img/ftc/robot-cad-hero.png" alt="Full Fusion 360 isometric CAD render of FTC 516 PowerPlay robot">
+            </div>
+            <figcaption class="sv-cap"><strong>Full-System CAD:</strong> Compact 13&Prime; passthrough chassis, DR4B lift, dual-side linkage &amp; claw.</figcaption>
+          </figure>
+          <figure class="sv-card">
+            <div class="sv-img-wrap">
+              <img class="cover" src="assets/img/ftc/robot-field.webp" alt="Built FTC 516 competition robot on the PowerPlay field">
+            </div>
+            <figcaption class="sv-cap"><strong>Competition Hardware:</strong> Custom CNC-cut 6061-T6 side plates, belt drivetrain &amp; sensorized claw.</figcaption>
+          </figure>
+          <figure class="sv-card">
+            <div class="sv-img-wrap">
+              <img src="assets/img/ftc/fea-sideplate.png" alt="Fusion 360 Von Mises stress contour plot of final triangular-cutout robot side plate">
+            </div>
+            <figcaption class="sv-cap"><strong>Final Side-Plate FEA (Fig. 8):</strong> Proportional triangular pockets &amp; filleted corners distribute impact stress cleanly.</figcaption>
+          </figure>
+          <figure class="sv-card">
+            <div class="sv-img-wrap">
+              <img src="assets/img/ftc/fea-chart.png" alt="Power-law curve of maximum Von Mises stress versus triangular cutout bluntness radius">
+            </div>
+            <figcaption class="sv-cap"><strong>Parametric FEA Sweep:</strong> 111.08 N impact max Von Mises stress vs. fillet radius (0.50&ndash;11.00 mm, R&sup2; = 0.9365).</figcaption>
+          </figure>
+        </section>
+      </div>
+
+      <section class="sheet-cols" aria-label="Project 3 engineering details">
+        <div class="sheet-block">
+          <h2>Objective &amp; High-Level Requirements</h2>
+          <p>Engineer a highly reliable FTC PowerPlay robot capable of competing for the state championship by eliminating 180&deg; turning during cone cycles while maximizing structural stiffness-to-weight under collision loads.</p>
+          <ul>
+            <li><strong>Compact Passthrough Footprint:</strong> Fit within a <strong>13&Prime; drivetrain width</strong> to navigate between ground junctions and score high cones rapidly.</li>
+            <li><strong>Fast Zero-Slop Actuation:</strong> Reach full vertical stack height under 0.6 s with zero gearbox skip or arm sag.</li>
+            <li><strong>Data-Driven Weight Reduction:</strong> Evaluate triangular cutout fillet bluntness (0.00&ndash;11.50 mm) under a worst-case <strong>111.08 N</strong> robot impact (12.7 kg decelerating from 2.19 m/s in 0.25 s).</li>
+          </ul>
+        </div>
+        <div class="sheet-block">
+          <h2>My Technical Contribution</h2>
+          <ul>
+            <li><strong>Full-Robot Subsystem Design:</strong> Designed across every major assembly in Fusion 360: pocketed 6061-T6 chassis with 13.7:1 HTD5 belt drive, 3-wheel REV 8192 CPR odometry pods, drilled <strong>1/3-weight-reduced DR4B</strong> lift with dual stacked gears &amp; zero-gravity rubber-band counterbalance, and dual-servo Sorbothane claw.</li>
+            <li><strong>180&deg; Dead-Stop Linkage:</strong> Sized 99.5:1 central gearbox and dual 1/8&Prime; aluminum linkages so the drive crank bottoms cleanly at 180&deg; max lift, eliminating over-travel damage.</li>
+            <li><strong>Parametric FEA Study:</strong> Executed 24 Fusion 360 static stress simulations across triangular cutout fillet radii (0.00&ndash;11.50 mm in 0.50 mm steps), establishing a power-law stress reduction (<em>y = 195.01x<sup>&minus;0.494</sup></em>, R&sup2; = 0.94) and selecting <strong>3.50 mm</strong> optimal fillets to minimize stress without excessive added mass.</li>
+          </ul>
+        </div>
+      </section>
+
+      <footer class="sheet-eval" aria-label="Project 3 results">
+        <div class="sheet-eval-top">
+          <div class="sheet-kpi"><strong>208 High Score</strong><span>#8 in Florida (204, 206, 208 pts)</span></div>
+          <div class="sheet-kpi"><strong>4.0 s Cycle</strong><span>0.5 s full DR4B lift extension</span></div>
+          <div class="sheet-kpi"><strong>29.30 Auto Avg</strong><span>Field-centric odometry + OpenCV</span></div>
+          <div class="sheet-kpi"><strong>2nd Inspire</strong><span>+ Think Award (Gulf Coast)</span></div>
+        </div>
+        <p><strong>Evaluation vs. Objective:</strong> Scoring climbed from 122 to 208 points across the league season, earning 2nd Inspire, the Think Award, and top-10 Florida standings. Both the counterbalanced DR4B and 180&deg; dual-side linkage logged 100% hardware reliability with zero visible wear across competition.</p>
+      </footer>
+    </article>
+
+    <!-- ==================== PAGE 4: DML AIR ENGINE & GD&T ==================== -->
+    <article class="sheet" aria-label="Project 4: Precision Machined Air Engine and GD&T">
+      <div>
+        <div class="sheet-topbar">
+          <div><strong>RYAN STEWART</strong> &middot; Mechanical, Robotics &amp; Aerospace Portfolio &middot; UF DML (EML2322L)</div>
+          <div>PROJECT <strong>04 / 04</strong></div>
+        </div>
+
+        <header class="sheet-header">
+          <div class="sheet-title-wrap">
+            <h1>Precision Machined Air Engine &amp; GD&amp;T Manufacturing</h1>
+            <p class="sheet-subtitle">SolidWorks ASME GD&amp;T Detailing, Bridgeport/South Bend/CNC Metal Fabrication &amp; Metrology Verification</p>
+          </div>
+          <div class="sheet-role-box">
+            <div>Drafter (P5), Inspector &amp; Machinist &middot; Team 1B</div>
+            <div class="sheet-disciplines">ASME GD&amp;T &middot; SolidWorks &middot; Mill &amp; Lathe &middot; Metrology / MIR</div>
+          </div>
+        </header>
+
+        <section class="sheet-visuals split-2x2" aria-label="Project 4 visuals">
+          <figure class="sv-card">
+            <div class="sv-img-wrap">
+              <img src="assets/img/dml/drawing-wheel.png" alt="EML2322L-P5 New Wheel Rev B SolidWorks engineering drawing drafted by Ryan Stewart">
+            </div>
+            <figcaption class="sv-cap"><strong>EML2322L-P5 Print (R. Stewart):</strong> Mild steel, Datums A&ndash;F, &plusmn;.001&Prime; C-bores &amp; 10-24 LH UNC.</figcaption>
+          </figure>
+          <figure class="sv-card">
+            <div class="sv-img-wrap">
+              <img class="cover" src="assets/img/dml/engine-bench.jpg" alt="Four finished 6061-T6 aluminum oscillating compressed-air engines next to dial calipers">
+            </div>
+            <figcaption class="sv-cap"><strong>Machined Air Engines (P1&ndash;P4):</strong> Four Team 1B 6061-T6 assemblies beside dial calipers.</figcaption>
+          </figure>
+          <figure class="sv-card">
+            <div class="sv-img-wrap">
+              <img src="assets/img/dml/mir-wheel.png" alt="EML2322L Manufacturing Inspection Record for P5 New Wheel signed by Inspector Ryan Stewart showing PASS">
+            </div>
+            <figcaption class="sv-cap"><strong>Metrology Verification (MIR P5):</strong> 16 caliper, DRO &amp; thread checks signed PASS by R. Stewart.</figcaption>
+          </figure>
+          <figure class="sv-card">
+            <div class="sv-img-wrap">
+              <img class="cover" src="assets/img/dml/dml-lab.jpg" alt="UF Design and Manufacturing Lab Bridgeport mills and South Bend lathes">
+            </div>
+            <figcaption class="sv-cap"><strong>UF DML Fabrication Shop:</strong> Bridgeport manual mills, South Bend lathes, CNC &amp; GMAW/GTAW.</figcaption>
+          </figure>
+        </section>
+      </div>
+
+      <section class="sheet-cols" aria-label="Project 4 engineering details">
+        <div class="sheet-block">
+          <h2>Objective &amp; High-Level Requirements</h2>
+          <p>Bridge CAD design and physical shop-floor manufacturing by detailing, machining, inspecting, and running an interchangeable 4-part oscillating-cylinder compressed-air engine inside UF&rsquo;s Design &amp; Manufacturing Lab (Team 1B).</p>
+          <ul>
+            <li><strong>Precision Sliding Fit:</strong> Maintain leak-resistant reciprocating seal between the 6061-T6 piston block bore (<code>P3: &Oslash;0.503 &plusmn;0.001&Prime;</code>) and turned piston (<code>P4: &Oslash;0.501 -0.005&Prime;</code>).</li>
+            <li><strong>Tight Inertial Hub Concentricity:</strong> Hold tight counterbore runout and depth tolerances on the mild-steel rotary wheel (<code>P5</code>) while preventing fastener back-out under high-RPM rotation.</li>
+            <li><strong>Traceable Inspection:</strong> Verify every critical linear, bore, thread, and profile dimension via formal Manufacturing Inspection Records (MIR).</li>
+          </ul>
+        </div>
+        <div class="sheet-block">
+          <h2>My Technical Contribution</h2>
+          <ul>
+            <li><strong>SolidWorks GD&amp;T Detailing (P5 Wheel):</strong> Authored <code>EML2322L-P5 Rev B</code> engineering print in mild steel establishing Datum structure <code>A&ndash;F</code>, <strong>&plusmn;0.001&Prime; / &plusmn;0.002&Prime;</strong> precision counterbores, a <code>10-24 LH UNC</code> left-hand hub thread to stay self-tightening under rotation, <code>6-32 UNC</code> crank-pin tap, and CNC profile callouts.</li>
+            <li><strong>Metrology &amp; MIR Sign-Off:</strong> Served as <strong>Inspector</strong> verifying all 16 wheel features using dial calipers, mill DROs, countersink gauges, and thread gauges (logged to <code>0.001&Prime;</code> tolerance bands).</li>
+            <li><strong>Hands-On Shop Machining:</strong> Trained and fabricated parts across <strong>Bridgeport manual mills, South Bend manual engine lathes, CNC profiling mills, sheet-metal, and GMAW/GTAW welding stations</strong>.</li>
+          </ul>
+        </div>
+      </section>
+
+      <footer class="sheet-eval" aria-label="Project 4 results">
+        <div class="sheet-eval-top">
+          <div class="sheet-kpi"><strong>&plusmn;0.001&Prime; Tol.</strong><span>Verified C-bore &amp; bore fits</span></div>
+          <div class="sheet-kpi"><strong>16 / 16 Checks</strong><span>P5 Wheel MIR &rarr; PASS</span></div>
+          <div class="sheet-kpi"><strong>4 Engines Built</strong><span>6061-T6 + Mild Steel Team 1B</span></div>
+          <div class="sheet-kpi"><strong>Multi-Process</strong><span>Bridgeport, South Bend &amp; CNC</span></div>
+        </div>
+        <p><strong>Evaluation vs. Objective:</strong> Every subassembly (<code>P1</code> Base, <code>P3</code> Piston Block, <code>P4</code> Piston, and <code>P5</code> Wheel) passed formal MIR inspection with zero rework required, and the assembled oscillating air engine ran smoothly at high RPM on shop air&mdash;proving direct mastery of GD&amp;T tolerancing and metal fabrication.</p>
+      </footer>
+    </article>
+  </main>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
