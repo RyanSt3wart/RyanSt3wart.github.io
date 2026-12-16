@@ -543,8 +543,12 @@ a {
   font-weight: 700;
 }
 
+#contact {
+  padding: 4.5rem 1.5rem;
+}
+
 .contact-role {
-  margin: 0 0 1.4rem;
+  margin: 0 0 1.25rem;
   font-family: var(--font-serif);
   font-style: italic;
   font-size: clamp(0.84rem, 1.55vw, 1.02rem);
@@ -562,13 +566,44 @@ a {
   align-items: center;
   justify-content: center;
   gap: 0.9rem;
-  margin-bottom: 1.35rem;
+  margin-bottom: 1.25rem;
   flex-wrap: wrap;
+}
+
+.social-icons {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.35rem;
+  margin: 0;
+  flex-wrap: wrap;
+}
+
+.social-icon-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  color: #4b5563;
+  transition: color 0.18s ease, transform 0.15s ease;
+}
+
+.social-icon-link svg {
+  width: 34px;
+  height: 34px;
+  display: block;
+}
+
+.social-icon-link:hover {
+  color: var(--ink);
+  transform: translateY(-2px);
 }
 
 .contact-resume {
   display: flex;
   justify-content: center;
+  margin-bottom: 1.05rem;
 }
 
 .social-pill {
