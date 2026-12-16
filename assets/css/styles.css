@@ -1609,6 +1609,231 @@ figure.wide .gallery-frame video {
   color: var(--ink);
 }
 
+/* Additional Print Portfolio Layouts (FPL, Dual MIL, FTC Subsystems, Page 5) */
+.sheet-visuals.fpl-grid {
+  grid-template-columns: 1.48fr 1fr;
+  grid-template-rows: 2.38in 2.02in;
+}
+
+.sv-meta-card {
+  margin: 0;
+  padding: 10px 12px;
+  background: var(--bg-light);
+  border: 1px solid var(--hairline);
+  border-top: 2.5px solid var(--accent);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.sv-meta-card h3 {
+  margin: 0 0 6px;
+  font-family: var(--font-display);
+  font-size: 7.8pt;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--ink);
+}
+
+.sv-meta-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.sv-meta-list li {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 7.8pt;
+  line-height: 1.28;
+  padding-bottom: 4px;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+  color: var(--ink-muted);
+}
+
+.sv-meta-list li:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.sv-meta-list strong {
+  color: var(--ink);
+  white-space: nowrap;
+}
+
+.sheet-nda-banner {
+  margin-top: 6px;
+  padding: 6px 9px;
+  background: #fdf9ec;
+  border: 1px solid rgba(254, 209, 54, 0.55);
+  border-left: 3px solid var(--accent);
+  font-size: 7.8pt;
+  line-height: 1.32;
+  color: var(--ink-muted);
+}
+
+.sheet-nda-banner strong {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 7.3pt;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--ink);
+  margin-bottom: 2px;
+}
+
+.sheet-subproj {
+  display: flex;
+  flex-direction: column;
+}
+
+.sheet-subproj + .sheet-subproj {
+  margin-top: 6px;
+  padding-top: 7px;
+  border-top: 1.5px solid var(--ink);
+}
+
+.sheet-subhead {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 5px;
+}
+
+.sheet-subhead h2 {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 9.8pt;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+  color: var(--ink);
+}
+
+.sheet-subhead span {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 8.2pt;
+  color: var(--ink-muted);
+}
+
+.sheet-visuals.strip-4 {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-rows: 1.52in;
+  gap: 7px;
+  margin-bottom: 6px;
+}
+
+.sheet-visuals.strip-4 .sv-cap {
+  padding: 3px 5px;
+  font-size: 6.7pt;
+  line-height: 1.22;
+}
+
+.sheet-cols.compact {
+  padding-top: 2px;
+  border-top: none;
+  gap: 14px;
+  margin-bottom: 3px;
+  flex: 0 0 auto;
+}
+
+.sheet-cols.compact .sheet-block h3 {
+  margin: 0 0 2px;
+  font-family: var(--font-display);
+  font-size: 7.5pt;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--ink);
+}
+
+.sheet-cols.compact .sheet-block p,
+.sheet-cols.compact .sheet-block ul {
+  font-size: 7.75pt;
+  line-height: 1.32;
+}
+
+.sheet-cols.compact .sheet-block li + li {
+  margin-top: 2px;
+}
+
+.sheet-visuals.ftc-top {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  grid-template-rows: 1.98in 1.62in;
+  gap: 8px;
+  margin-bottom: 7px;
+}
+
+.sheet-subsystems-4 {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-rows: 0.96in;
+  gap: 7px;
+  margin-bottom: 8px;
+}
+
+.sheet-subsystems-4 .sv-cap {
+  padding: 2.5px 6px;
+  font-size: 6.8pt;
+  text-align: center;
+}
+
+.sheet-visuals.strip-3 {
+  grid-template-columns: 1.15fr 1fr 1fr;
+  grid-template-rows: 1.64in;
+  gap: 8px;
+  margin-bottom: 6px;
+}
+
+.sheet-interntrack-row {
+  display: grid;
+  grid-template-columns: 1.15fr 1fr;
+  gap: 14px;
+  align-items: stretch;
+  margin-bottom: 6px;
+}
+
+.sheet-interntrack-row .sv-card {
+  height: 1.68in;
+}
+
+.sheet-skills-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 8px;
+  padding-top: 6px;
+  border-top: 1.5px solid var(--ink);
+}
+
+.sheet-skill-box {
+  background: var(--bg-light);
+  border-top: 2.5px solid var(--accent);
+  padding: 6px 8px;
+}
+
+.sheet-skill-box h3 {
+  margin: 0 0 2px;
+  font-family: var(--font-display);
+  font-size: 7.4pt;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--ink);
+}
+
+.sheet-skill-box p {
+  margin: 0;
+  font-size: 7pt;
+  line-height: 1.28;
+  color: var(--ink-muted);
+}
+
 /* ---------- Print Media Rules ---------- */
 @page {
   size: letter portrait;
